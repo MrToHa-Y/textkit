@@ -1,0 +1,11 @@
+{
+  "name": "textkit",
+  "version": "0.1.0",
+  "description": "Small text helpers. Test repository for PRism",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
